@@ -1,0 +1,21 @@
+/* เพิ่มในไฟล์ css ที่ import อยู่ */
+.pretty-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 18px;
+  background: #fff;
+  box-shadow: 0 2px 8px #e0e7ef33;
+}
+.pretty-table th, .pretty-table td {
+  border: 1px solid #e2e8f0;
+  padding: 12px 10px;
+  text-align: left;
+}
+.pretty-table th {
+  background: #2563eb;
+  color: #fff;
+  font-weight: bold;
+}
+.pretty-table tr:hover {
+  background: #e0e7ef;
+}
